@@ -11,9 +11,9 @@ app.use(express.json());
 // Shopify Config
 // ===============================
 
-const SHOPIFY_STORE_URL = 'your-store.myshopify.com';
-const SHOPIFY_ADMIN_ACCESS_TOKEN = 'your-admin-token';
-const SHOPIFY_API_VERSION = '2024-04';
+const SHOPIFY_STORE_URL = process.env.SHOPIFY_STORE_URL;
+const SHOPIFY_ADMIN_ACCESS_TOKEN = process.env.SHOPIFY_ADMIN_ACCESS_TOKEN;
+const SHOPIFY_API_VERSION = process.env.SHOPIFY_API_VERSION;
 
 // ===============================
 // Shopify Admin API
